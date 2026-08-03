@@ -1,6 +1,6 @@
 Also on dockerhub:
 
-https://hub.docker.com/r/donuk/basicauth
+https://hub.docker.com/r/donuk/selfsignedhttpsproxy
 
 Proxy example.com with self signedssl:
 
