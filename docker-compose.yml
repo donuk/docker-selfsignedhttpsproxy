@@ -13,4 +13,4 @@ services:
       - ./setup-ssl-cert.sh:/docker-entrypoint.d/99-setup-ssl-cert.sh
 
   nginx:
-    image: nginx:latest
+    image: nginx:1.30.6
